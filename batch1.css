@@ -1,0 +1,120 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+img{
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+@media(max-width:600px){
+    img{
+        width: 100%;
+    }
+}
+
+video{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+ol{
+    list-style-type: upper-roman;
+}
+
+ul{
+    list-style-type: disc;
+}
+
+table,
+th,
+td{
+    border: 1px solid white;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+th{
+    background-color: purple;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: green;
+    color: white;
+}
+
+#p1{
+    font-style: italic;
+}
+
+#p2{
+    font-style: normal;
+}
+
+.pclass{
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+h1{
+    text-align: center;
+    padding: 20px;
+    border: 3px solid red;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+nav a{
+    color: cyan;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+@media(min-width:1024px){
+    nav{
+        flex-direction: row;
+        gap: 50px;
+    }
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.grid div{
+    border: 2px solid white;
+    padding: 20px;
+    text-align: center;
+}
+
+@media(max-width:600px){
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
